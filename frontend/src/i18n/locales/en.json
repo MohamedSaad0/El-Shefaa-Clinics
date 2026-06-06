@@ -1,0 +1,549 @@
+{
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "patients": "Patient Management",
+    "patientsList": "Patients",
+    "appointments": "Appointments",
+    "medicalRecords": "Medical Records",
+    "finance": "Finance",
+    "invoices": "Invoices & Insurance",
+    "zakat": "Zakat Authority Link",
+    "insuranceCompanies": "Insurance Companies",
+    "marketing": "Marketing",
+    "campaigns": "Marketing Campaigns",
+    "administration": "Administration",
+    "reports": "Reports & Statistics",
+    "medicalStaff": "Medical Staff",
+    "settings": "Settings",
+    "logout": "Log Out"
+  },
+  "header": {
+    "newAppointment": "New Appointment",
+    "newPatient": "New Patient",
+    "notifications": "Notifications"
+  },
+  "campaigns": {
+    "title": "Marketing Campaigns",
+    "tabs": {
+      "overview": "Overview",
+      "roi": "ROI Analysis",
+      "leads": "Leads Management"
+    },
+    "kpi": {
+      "roi": "Return on Investment",
+      "newLeads": "New Leads",
+      "totalClicks": "Total Clicks",
+      "ltv": "Avg. Customer LTV"
+    },
+    "chart": {
+      "title": "Ad Platform Performance",
+      "yAxisLabel": "Conversion Rate"
+    },
+    "table": {
+      "title": "Active Campaigns",
+      "campaign": "Campaign Name",
+      "platform": "Platform",
+      "goal": "Goal",
+      "status": "Status",
+      "budget": "Budget",
+      "spent": "Spent",
+      "actions": "Actions",
+      "statistics": "Statistics",
+      "searchPlaceholder": "Search campaigns...",
+      "newCampaign": "New Campaign"
+    },
+    "roi": {
+      "title": "Campaign Financial ROI Report (Marketing ROI)",
+      "subtitle": "Based on actual spend and revenue from converted patients",
+      "campaign": "Campaign",
+      "platform": "Platform",
+      "spent": "Spent",
+      "conversions": "Conversions",
+      "cpa": "Cost per Conversion (CPA)",
+      "avgLtv": "Avg LTV",
+      "revenue": "Realized Revenue",
+      "roiLabel": "ROI"
+    },
+    "leads": {
+      "title": "Leads Management",
+      "subtitle": "Convert campaign leads into registered patients",
+      "name": "Name",
+      "phone": "Phone",
+      "specialty": "Interested Specialty",
+      "source": "Source",
+      "date": "Date",
+      "actions": "Actions",
+      "convertToPatient": "Convert to Patient"
+    },
+    "status": {
+      "active": "Active",
+      "scheduled": "Scheduled",
+      "expired": "Expired"
+    },
+    "goals": {
+      "conversions": "Conversions",
+      "clicks": "Clicks"
+    }
+  },
+  "patients": {
+    "title": "Patient Management",
+    "addPatient": "Add Patient",
+    "table": {
+      "title": "Patient List",
+      "fileNumber": "File No.",
+      "patientName": "Patient Name",
+      "nationalId": "National ID",
+      "age": "Age",
+      "gender": "Gender",
+      "specialty": "Specialty",
+      "lastVisit": "Last Visit",
+      "insurance": "Insurance",
+      "status": "Status",
+      "actions": "Actions",
+      "searchPlaceholder": "Search by name, ID, or file number...",
+      "allPatients": "All Patients",
+      "allSpecialties": "All Specialties",
+      "allStatuses": "All Statuses",
+      "noPatients": "No patients found"
+    },
+    "status": {
+      "active": "Active",
+      "followup": "Follow-up",
+      "chronic": "Chronic"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "specialty": {
+      "cardiology": "Cardiology",
+      "pulmonology": "Pulmonology",
+      "gastroenterology": "Gastroenterology",
+      "nephrology": "Nephrology",
+      "internal": "Internal Medicine",
+      "neurology": "Neurology",
+      "pediatrics": "Pediatrics"
+    },
+    "modal": {
+      "title": "Add New Patient",
+      "firstName": "First Name",
+      "familyName": "Family Name",
+      "nationalId": "National ID / Iqama No.",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "phone": "Mobile Number",
+      "insuranceCompany": "Insurance Company",
+      "insurancePolicyNumber": "Insurance Policy No.",
+      "specialty": "Required Specialty",
+      "campaignSource": "Campaign Source",
+      "submit": "Register Patient",
+      "cancel": "Cancel",
+      "selectGender": "Select gender",
+      "selectInsurance": "Select insurance company",
+      "selectSpecialty": "Select specialty",
+      "selectSource": "Select source",
+      "noInsurance": "No Insurance"
+    }
+  },
+  "appointments": {
+    "title": "Appointments & Bookings",
+    "addAppointment": "Add Appointment +",
+    "panelTitle": "Chronic Diseases & Diagnoses",
+    "tabs": {
+      "all": "All",
+      "confirmed": "Confirmed",
+      "upcoming": "Upcoming",
+      "waiting": "Waiting"
+    },
+    "table": {
+      "time": "Time",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "specialty": "Specialty",
+      "visitType": "Visit Type",
+      "status": "Status",
+      "detailsBtn": "Details"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "upcoming": "Upcoming",
+      "waiting": "Waiting",
+      "cancelled": "Cancelled"
+    },
+    "calendar": {
+      "legend": "Has appointments"
+    },
+    "modal": {
+      "title": "Add New Appointment",
+      "patient": "Patient",
+      "patientPlaceholder": "Search by patient name or file number",
+      "specialty": "Specialty",
+      "doctor": "Doctor",
+      "date": "Date",
+      "time": "Time",
+      "visitType": "Visit Type",
+      "reminder": "Reminder",
+      "notes": "Notes",
+      "notesPlaceholder": "Additional notes...",
+      "selectSpecialty": "Select specialty",
+      "selectDoctor": "Select doctor",
+      "selectTime": "Select time",
+      "selectVisitType": "Select visit type",
+      "selectReminder": "Select reminder method",
+      "visitTypeFirst": "First Visit",
+      "visitTypeFollowup": "Follow-up",
+      "reminderWhatsappSms": "WhatsApp + SMS",
+      "reminderSmsOnly": "SMS Only",
+      "reminderNone": "No Reminder",
+      "submit": "Book Appointment",
+      "cancel": "Cancel"
+    }
+  },
+  "records": {
+    "title": "Medical Records",
+    "edit": "Edit",
+    "print": "Print",
+    "fileNumber": "File No.",
+    "nationalId": "National ID",
+    "dateOfBirth": "Date of Birth",
+    "gender": "Gender",
+    "bloodType": "Blood Type",
+    "phone": "Phone",
+    "emergency": "Emergency",
+    "lastVisit": "Last Visit",
+    "tabs": {
+      "conditions": "Conditions",
+      "medications": "Medications",
+      "labResults": "Lab Results",
+      "history": "Medical History"
+    },
+    "conditions": {
+      "title": "Chronic Diseases & Diagnoses",
+      "addBtn": "Add +",
+      "diagnosis": "Diagnosed",
+      "icd10": "ICD-10"
+    },
+    "diagnosisStatus": {
+      "ongoing": "Ongoing",
+      "warning": "Warning"
+    },
+    "comingSoon": "Coming Soon"
+  },
+  "insurance": {
+    "title": "Insurance Contracts",
+    "editContract": "Edit Contract",
+    "renew": "Renew",
+    "status": {
+      "active": "Active",
+      "expired": "Expired"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "alerts": {
+      "nphies": {
+        "title": "NPHIES Accreditation Renewal",
+        "body": "Renewal due in 30 days — Accreditation No."
+      },
+      "appointments": {
+        "title": "Today's Appointments Alert",
+        "body": "patients waiting for examination — last updated 5 minutes ago"
+      }
+    },
+    "kpi": {
+      "patients": "Total Registered Patients",
+      "appointments": "Today's Appointments",
+      "revenue": "Month Revenue (SAR)",
+      "insuranceAcceptance": "Insurance Acceptance Rate",
+      "vsLastMonth": "+180% vs last month"
+    },
+    "revenueChart": {
+      "title": "Revenue — Last 12 Months",
+      "subtitle": "Saudi Riyal",
+      "export": "Export",
+      "revenue": "Revenue (K SAR)",
+      "claims": "Insurance Claims"
+    },
+    "insuranceClaims": {
+      "title": "Insurance Claims",
+      "claims": "claims"
+    },
+    "specialties": {
+      "title": "Most Requested Specialties"
+    },
+    "todayAppointments": {
+      "title": "Today's Appointments"
+    },
+    "financialSummary": {
+      "title": "Daily Financial Summary",
+      "incoming": "Incoming Payments",
+      "pending": "Pending Collection",
+      "insuranceClaims": "Insurance Claims"
+    }
+  },
+  "invoices": {
+    "title": "Invoices & Insurance",
+    "kpi": {
+      "totalInvoices": "Total Invoices This Month",
+      "collected": "Collected Amount",
+      "pending": "Pending Collection",
+      "claims": "Insurance Claims This Month"
+    },
+    "tabs": {
+      "invoices": "Invoices",
+      "claims": "Insurance Claims",
+      "patientAccounts": "Patient Accounts",
+      "doctorEntitlements": "Doctor Entitlements",
+      "expenses": "Expense Records"
+    },
+    "table": {
+      "invoiceNumber": "Invoice No.",
+      "patientName": "Patient Name",
+      "date": "Date",
+      "services": "Services",
+      "amount": "Amount",
+      "taxPct": "Tax (%)",
+      "total": "Total",
+      "insurance": "Insurance",
+      "status": "Status",
+      "zatca": "ZATCA",
+      "actions": "Actions",
+      "searchPlaceholder": "Search by invoice or patient...",
+      "allStatuses": "All Statuses",
+      "newInvoice": "New Invoice",
+      "exportExcel": "Export Excel"
+    },
+    "invoiceStatus": {
+      "paid": "Paid",
+      "partial": "Partial",
+      "suspended": "Suspended",
+      "unpaid": "Unpaid"
+    },
+    "zatcaStatus": {
+      "sent": "Sent",
+      "pending": "Pending"
+    },
+    "claims": {
+      "claimNumber": "Claim No.",
+      "patient": "Patient",
+      "insuranceCompany": "Insurance Company",
+      "sendDate": "Send Date",
+      "amount": "Amount",
+      "nphiesId": "NPHIES ID",
+      "status": "Status",
+      "actions": "Actions",
+      "details": "Details",
+      "resubmit": "Resubmit",
+      "searchPlaceholder": "Search by claim number...",
+      "allCompanies": "All Companies",
+      "allStatuses": "All Statuses",
+      "claimStatus": {
+        "accepted": "Accepted",
+        "review": "Under Review",
+        "rejected": "Rejected"
+      }
+    },
+    "patientAccounts": {
+      "patient": "Patient",
+      "totalInvoices": "Total Invoices",
+      "totalPaid": "Total Paid",
+      "remaining": "Remaining Balance",
+      "lastPayment": "Last Payment",
+      "status": "Status",
+      "actions": "Actions",
+      "statement": "Statement",
+      "report": "Debt Report",
+      "searchPlaceholder": "Search patient...",
+      "allBalances": "All Balances",
+      "accountStatus": {
+        "due": "Due",
+        "settled": "Settled"
+      }
+    },
+    "doctorEntitlements": {
+      "doctor": "Doctor",
+      "specialty": "Specialty",
+      "serviceCount": "Services",
+      "totalRevenue": "Total Revenue",
+      "commissionPct": "Commission %",
+      "totalEntitlement": "Total Entitlement",
+      "prepaid": "Prepaid",
+      "remaining": "Remaining Balance",
+      "actions": "Actions",
+      "pay": "Pay Entitlements",
+      "processAll": "Process All Payments",
+      "print": "Print Entitlements"
+    },
+    "expenses": {
+      "date": "Date",
+      "doctor": "Doctor",
+      "amount": "Amount Paid",
+      "paymentMethod": "Payment Method",
+      "notes": "Notes",
+      "actions": "Actions",
+      "printVoucher": "Print Voucher",
+      "export": "Export Payments (PDF)",
+      "searchPlaceholder": "Search patient..."
+    }
+  },
+  "zatca": {
+    "title": "Zakat Authority Link",
+    "kpi": {
+      "connectionLabel": "Fatoora Connection Status",
+      "connected": "Connected",
+      "totalSent": "Total Invoices Sent",
+      "rejected": "Rejected Invoices",
+      "alerts": "System Alerts"
+    },
+    "table": {
+      "invoiceNumber": "Invoice No.",
+      "time": "Time",
+      "type": "Type",
+      "uuid": "UUID",
+      "status": "Status"
+    },
+    "invoiceType": {
+      "simplified": "Simplified Tax",
+      "standard": "Standard Tax"
+    },
+    "invoiceStatus": {
+      "accepted": "Accepted"
+    },
+    "csr": {
+      "sectionTitle": "Digital Certificate Info (CSR)",
+      "solutionId": "Device Serial No. (Solution ID)",
+      "expiryDate": "Certificate Expiry Date",
+      "environment": "Operating Environment",
+      "production": "Production",
+      "update": "Update Digital Certificate",
+      "modalTitle": "Create New Certificate Signing Request (CSR)",
+      "infoNote": "These details will be used to generate the CSR file required to link the system with the Fatoora platform (integration phase).",
+      "commonName": "Common Name",
+      "orgName": "Organization Name",
+      "orgUnit": "Department (OU)",
+      "country": "Country",
+      "taxCategory": "Tax Category",
+      "healthCare": "HealthCare",
+      "invoiceTypes": "Supported Invoice Types",
+      "b2c": "Simplified Tax (B2C)",
+      "b2b": "Standard Tax (B2B)",
+      "address": "Address",
+      "generate": "Generate CSR Request",
+      "cancel": "Cancel"
+    }
+  },
+  "insuranceCompanies": {
+    "title": "Insurance Companies",
+    "addCompany": "Add Insurance Company",
+    "searchPlaceholder": "Search insurance company",
+    "table": {
+      "logo": "Logo",
+      "name": "Company Name",
+      "nphiesId": "NPHIES ID",
+      "contractExpiry": "Contract Expiry",
+      "defaultCoinsurance": "Default Co-insurance",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "coverage": {
+      "modalTitle": "Edit Coverage Settings",
+      "infoNote": "Edit coverage and deductible (Deductible/Co-pay) rates and prior authorizations per service",
+      "tabs": {
+        "medical": "Medical Services",
+        "medications": "Medications",
+        "radiology": "Radiology & Lab"
+      },
+      "resetAll": "Reset All Deductibles",
+      "coverAll": "100% Coverage for All",
+      "serviceName": "Service Name",
+      "cpt": "CPT",
+      "coveragePct": "Coverage %",
+      "coinsurancePct": "Co-insurance %",
+      "priorAuth": "Prior Auth",
+      "save": "Save Changes",
+      "cancel": "Cancel"
+    }
+  },
+  "reports": {
+    "title": "Reports & Statistics",
+    "revenueChart": {
+      "title": "Monthly Revenue",
+      "subtitle": "Compared to previous year"
+    },
+    "patientDistribution": {
+      "title": "Patient Distribution",
+      "male": "Male",
+      "female": "Female",
+      "children": "Children"
+    },
+    "doctorPerformance": {
+      "title": "Doctor Performance",
+      "patients": "patients"
+    },
+    "qualityIndicators": {
+      "title": "Quality Indicators",
+      "patientSatisfaction": "Patient Satisfaction",
+      "appointmentCancellation": "Appointment Cancellation Rate",
+      "insuranceAcceptance": "Insurance Acceptance Rate",
+      "avgWaitTime": "Avg. Wait Time",
+      "minutes": "min"
+    },
+    "quickReports": {
+      "title": "Quick Reports",
+      "monthlyRevenue": "Monthly Revenue Report",
+      "insuranceClaims": "Insurance Claims Report",
+      "patientFlow": "Patient Flow Report",
+      "doctorPerf": "Doctor Performance",
+      "exportPdf": "Export Full Report (PDF)"
+    }
+  },
+  "staff": {
+    "title": "Medical Staff",
+    "addDoctor": "Add Doctor",
+    "searchPlaceholder": "Search for a doctor or staff...",
+    "allSpecialties": "All Specialties",
+    "rating": "rating",
+    "patientsPerMonth": "patients/month",
+    "specialty": {
+      "cardiology": "Cardiology",
+      "surgery": "Surgery",
+      "internal": "Internal Medicine",
+      "pediatrics": "Pediatrics",
+      "neurology": "Neurology",
+      "orthopedics": "Orthopedics",
+      "dermatology": "Dermatology",
+      "ophthalmology": "Ophthalmology"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "sectionTitle": "System Settings",
+    "nav": {
+      "centerInfo": "Center Information",
+      "nphies": "NPHIES Integration",
+      "insurance": "Insurance Companies",
+      "specialties": "Specialties & Services",
+      "users": "User Management"
+    },
+    "centerInfo": {
+      "nameAr": "Center Name (Arabic)",
+      "nameEn": "Center Name (English)",
+      "licenseNumber": "Health License No.",
+      "commercialReg": "Commercial Register No.",
+      "city": "City",
+      "phone": "Mobile Number",
+      "address": "Address",
+      "save": "Save Changes",
+      "comingSoon": "Coming Soon"
+    }
+  },
+  "user": {
+    "name": "Dr. Ahmed Al-Mansouri",
+    "role": "Center Director"
+  },
+  "clinic": {
+    "name": "Al-Shifa Medical Center",
+    "nameEn": "Al-Shifa Medical Center"
+  }
+}

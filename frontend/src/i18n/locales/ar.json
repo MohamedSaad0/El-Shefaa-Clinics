@@ -1,0 +1,549 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "dashboard": "لوحة التحكم",
+    "patients": "إدارة المرضى",
+    "patientsList": "المرضى",
+    "appointments": "المواعيد",
+    "medicalRecords": "السجلات الطبية",
+    "finance": "المالية",
+    "invoices": "الفواتير والتأمين",
+    "zakat": "الربط مع هيئة الزكاة",
+    "insuranceCompanies": "شركات التأمين",
+    "marketing": "التسويق",
+    "campaigns": "حملات التسويق",
+    "administration": "الإدارة",
+    "reports": "التقارير والإحصاءات",
+    "medicalStaff": "الكوادر الطبية",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "header": {
+    "newAppointment": "موعد جديد",
+    "newPatient": "مريض جديد",
+    "notifications": "الإشعارات"
+  },
+  "campaigns": {
+    "title": "الحملات التسويقية",
+    "tabs": {
+      "overview": "نظرة عامة",
+      "roi": "تحليل العائد (ROI)",
+      "leads": "إدارة المهتمين"
+    },
+    "kpi": {
+      "roi": "عائد الاستثمار",
+      "newLeads": "مرضى جدد (Leads)",
+      "totalClicks": "إجمالي النقرات",
+      "ltv": "متوسط قيمة العميل (LTV)"
+    },
+    "chart": {
+      "title": "أداء المنصات الإعلانية",
+      "yAxisLabel": "نسبة التحويل"
+    },
+    "table": {
+      "title": "إدارة الحملات النشطة",
+      "campaign": "اسم الحملة",
+      "platform": "المنصة",
+      "goal": "الهدف",
+      "status": "الحالة",
+      "budget": "الميزانية",
+      "spent": "الانفاق",
+      "actions": "إجراءات",
+      "statistics": "إحصائيات",
+      "searchPlaceholder": "ابحث عن حملة...",
+      "newCampaign": "حملة جديدة"
+    },
+    "roi": {
+      "title": "تقرير العائد المالي للحملات (Marketing ROI)",
+      "subtitle": "مبني على الإنفاق الفعلي والإيرادات المحققة من المرضى المحولين",
+      "campaign": "الحملة",
+      "platform": "المنصة",
+      "spent": "الإنفاق",
+      "conversions": "التحويلات",
+      "cpa": "تكلفة التحويل (CPA)",
+      "avgLtv": "متوسط LTV",
+      "revenue": "الإيرادات المحققة",
+      "roiLabel": "العائد (ROI)"
+    },
+    "leads": {
+      "title": "إدارة المهتمين (Leads)",
+      "subtitle": "تحويل المهتمين من الحملات إلى مرضى مسجلين",
+      "name": "الاسم",
+      "phone": "الجوال",
+      "specialty": "التخصص المهتم به",
+      "source": "المصدر",
+      "date": "التاريخ",
+      "actions": "إجراءات",
+      "convertToPatient": "تحويل لمريض"
+    },
+    "status": {
+      "active": "نشط",
+      "scheduled": "مجدولة",
+      "expired": "منتهي"
+    },
+    "goals": {
+      "conversions": "التحويلات",
+      "clicks": "النقرات"
+    }
+  },
+  "patients": {
+    "title": "إداره المرضى",
+    "addPatient": "اضافة مريض",
+    "table": {
+      "title": "قائمة المرضى",
+      "fileNumber": "رقم الملف",
+      "patientName": "اسم المريض",
+      "nationalId": "رقم الهوية",
+      "age": "العمر",
+      "gender": "الجنس",
+      "specialty": "التخصص",
+      "lastVisit": "آخر زيارة",
+      "insurance": "التأمين",
+      "status": "الحالة",
+      "actions": "إجراءات",
+      "searchPlaceholder": "ابحث بالاسم أو رقم الهوية أو رقم الملف...",
+      "allPatients": "كل المرضى",
+      "allSpecialties": "كل التخصصات",
+      "allStatuses": "كل الحالات",
+      "noPatients": "لا يوجد مرضى"
+    },
+    "status": {
+      "active": "نشط",
+      "followup": "متابعه",
+      "chronic": "مزمن"
+    },
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى"
+    },
+    "specialty": {
+      "cardiology": "قلب",
+      "pulmonology": "رئه",
+      "gastroenterology": "معده",
+      "nephrology": "كلى",
+      "internal": "باطنية",
+      "neurology": "أعصاب",
+      "pediatrics": "أطفال"
+    },
+    "modal": {
+      "title": "اضافه مريض جديد",
+      "firstName": "الاسم الأول",
+      "familyName": "اسم العائلة",
+      "nationalId": "رقم الهوية / الإقامة",
+      "dateOfBirth": "تاريخ الميلاد",
+      "gender": "الجنس",
+      "phone": "رقم الجوال",
+      "insuranceCompany": "شركة التأمين",
+      "insurancePolicyNumber": "رقم بوليصة التأمين",
+      "specialty": "التخصص المطلوب",
+      "campaignSource": "مصدر الحملة التسويقية",
+      "submit": "تسجيل المريض",
+      "cancel": "الغاء",
+      "selectGender": "اختر الجنس",
+      "selectInsurance": "اختر شركة التأمين",
+      "selectSpecialty": "اختر التخصص",
+      "selectSource": "اختر المصدر",
+      "noInsurance": "بدون تأمين"
+    }
+  },
+  "appointments": {
+    "title": "المواعيد والحجوزات",
+    "addAppointment": "اضافة موعد +",
+    "panelTitle": "الأمراض المزمنة والتشخيصات",
+    "tabs": {
+      "all": "الكل",
+      "confirmed": "مؤكده",
+      "upcoming": "قادمه",
+      "waiting": "انتظار"
+    },
+    "table": {
+      "time": "الوقت",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "specialty": "التخصص",
+      "visitType": "نوع الزياره",
+      "status": "الحالة",
+      "detailsBtn": "تفاصيل"
+    },
+    "status": {
+      "confirmed": "مؤكد",
+      "upcoming": "قادم",
+      "waiting": "انتظار",
+      "cancelled": "ملغى"
+    },
+    "calendar": {
+      "legend": "يوجد مواعيد"
+    },
+    "modal": {
+      "title": "اضافه موعد جديد",
+      "patient": "المريض",
+      "patientPlaceholder": "ابحث باسم المريض او رقم الملف",
+      "specialty": "التخصص",
+      "doctor": "الطبيب",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "visitType": "نوع الزياره",
+      "reminder": "التذكير",
+      "notes": "ملاحظات",
+      "notesPlaceholder": "ملاحظات إضافية...",
+      "selectSpecialty": "اختر التخصص",
+      "selectDoctor": "اختر الطبيب",
+      "selectTime": "اختر الوقت",
+      "selectVisitType": "اختر نوع الزياره",
+      "selectReminder": "اختر طريقة التذكير",
+      "visitTypeFirst": "اول مره",
+      "visitTypeFollowup": "متابعه",
+      "reminderWhatsappSms": "واتساب + SMS",
+      "reminderSmsOnly": "SMS فقط",
+      "reminderNone": "بدون تذكير",
+      "submit": "حجز الموعد",
+      "cancel": "الغاء"
+    }
+  },
+  "records": {
+    "title": "السجلات الطبية",
+    "edit": "تحرير",
+    "print": "طباعه",
+    "fileNumber": "رقم الملف",
+    "nationalId": "رقم الهوية",
+    "dateOfBirth": "تاريخ الميلاد",
+    "gender": "الجنس",
+    "bloodType": "فصيلة الدم",
+    "phone": "الجوال",
+    "emergency": "الطارئ",
+    "lastVisit": "آخر زيارة",
+    "tabs": {
+      "conditions": "الحالات المرضيه",
+      "medications": "الادويه",
+      "labResults": "نتائج المختبر",
+      "history": "التاريخ الطبي"
+    },
+    "conditions": {
+      "title": "الأمراض المزمنة والتشخيصات",
+      "addBtn": "اضافة +",
+      "diagnosis": "تشخيص",
+      "icd10": "ICD-10"
+    },
+    "diagnosisStatus": {
+      "ongoing": "مستمر",
+      "warning": "تحذير"
+    },
+    "comingSoon": "قريباً"
+  },
+  "insurance": {
+    "title": "عقود التأمين",
+    "editContract": "تعديل العقد",
+    "renew": "تجديد",
+    "status": {
+      "active": "نشط",
+      "expired": "منتهي"
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "alerts": {
+      "nphies": {
+        "title": "تجديد اعتماد NPHIES",
+        "body": "يستحق التجديد خلال ٣٠ يوماً — رقم الاعتماد"
+      },
+      "appointments": {
+        "title": "تنبيه: مواعيد اليوم",
+        "body": "مرضى في انتظار الفحص — آخر تحديث قبل ٥ دقائق"
+      }
+    },
+    "kpi": {
+      "patients": "إجمالي المرضى المسجلين",
+      "appointments": "مواعيد اليوم",
+      "revenue": "إيرادات الشهر (ريال)",
+      "insuranceAcceptance": "نسبة قبول التأمين",
+      "vsLastMonth": "+١٨٠٪ عن الشهر الماضي"
+    },
+    "revenueChart": {
+      "title": "إيرادات آخر ١٢ أشهر",
+      "subtitle": "بالريال السعودي",
+      "export": "تصدير",
+      "revenue": "الإيرادات (ألف ريال)",
+      "claims": "مطالبات التأمين"
+    },
+    "insuranceClaims": {
+      "title": "مطالبات التأمين",
+      "claims": "مطالبة"
+    },
+    "specialties": {
+      "title": "التخصصات الأكثر طلباً"
+    },
+    "todayAppointments": {
+      "title": "مواعيد اليوم"
+    },
+    "financialSummary": {
+      "title": "ملخص مالي اليوم",
+      "incoming": "مدفوعات واردة",
+      "pending": "قيد التحصيل",
+      "insuranceClaims": "مطالبات تأمين"
+    }
+  },
+  "invoices": {
+    "title": "الفواتير والتأمين",
+    "kpi": {
+      "totalInvoices": "إجمالي الفواتير هذا الشهر",
+      "collected": "المبالغ المحصلة",
+      "pending": "مستحقات قيد التحصيل",
+      "claims": "مطالبات تأمين هذا الشهر"
+    },
+    "tabs": {
+      "invoices": "الفواتير",
+      "claims": "مطالبات التأمين",
+      "patientAccounts": "حسابات المرضى",
+      "doctorEntitlements": "مستحقات الاطباء",
+      "expenses": "سجل المصروفات"
+    },
+    "table": {
+      "invoiceNumber": "رقم الفاتورة",
+      "patientName": "اسم المريض",
+      "date": "التاريخ",
+      "services": "الخدمات",
+      "amount": "المبلغ",
+      "taxPct": "الضريبة(%)",
+      "total": "الإجمالي",
+      "insurance": "التأمين",
+      "status": "الحالة",
+      "zatca": "ZATCA",
+      "actions": "إجراءات",
+      "searchPlaceholder": "ابحث بأسم الفاتورة او رقم المريض...",
+      "allStatuses": "كل الحالات",
+      "newInvoice": "فاتورة جديدة",
+      "exportExcel": "تصدير Excel"
+    },
+    "invoiceStatus": {
+      "paid": "مدفوع",
+      "partial": "جزئي",
+      "suspended": "معلق",
+      "unpaid": "غير مدفوع"
+    },
+    "zatcaStatus": {
+      "sent": "مرسل",
+      "pending": "معلق"
+    },
+    "claims": {
+      "claimNumber": "رقم المطالبة",
+      "patient": "المريض",
+      "insuranceCompany": "شركة التأمين",
+      "sendDate": "تاريخ الإرسال",
+      "amount": "المبلغ",
+      "nphiesId": "NPHIES ID",
+      "status": "الحالة",
+      "actions": "إجراءات",
+      "details": "تفاصيل",
+      "resubmit": "اعادة تقديم",
+      "searchPlaceholder": "ابحث برقم المطالبة...",
+      "allCompanies": "كل شركات التأمين",
+      "allStatuses": "كل الحالات",
+      "claimStatus": {
+        "accepted": "مقبولة",
+        "review": "قيد المراجعة",
+        "rejected": "مرفوضة"
+      }
+    },
+    "patientAccounts": {
+      "patient": "المريض",
+      "totalInvoices": "اجمالي الفواتير",
+      "totalPaid": "اجمالي المدفوع",
+      "remaining": "الرصيد المتبقي",
+      "lastPayment": "اخر دفعه",
+      "status": "الحالة",
+      "actions": "إجراءات",
+      "statement": "كشف حساب",
+      "report": "تقرير المديونات",
+      "searchPlaceholder": "ابحث عن مريض...",
+      "allBalances": "كل الارصده",
+      "accountStatus": {
+        "due": "مستحق",
+        "settled": "مسدد"
+      }
+    },
+    "doctorEntitlements": {
+      "doctor": "الطبيب",
+      "specialty": "التخصص",
+      "serviceCount": "عدد الخدمات",
+      "totalRevenue": "اجمالي الإيرادات",
+      "commissionPct": "نسبة العمولة",
+      "totalEntitlement": "اجمالي المستحق",
+      "prepaid": "المدفوع مسبقاً",
+      "remaining": "الرصيد المستحق",
+      "actions": "إجراءات",
+      "pay": "صرف مستحقات",
+      "processAll": "معالجة جميع الدفعات",
+      "print": "طباعة كشف المستحقات"
+    },
+    "expenses": {
+      "date": "التاريخ",
+      "doctor": "الطبيب",
+      "amount": "المبلغ المصروف",
+      "paymentMethod": "طريقة الصرف",
+      "notes": "ملاحظات",
+      "actions": "إجراءات",
+      "printVoucher": "طباعة السند",
+      "export": "تصدير سجل المدفوعات (PDF)",
+      "searchPlaceholder": "ابحث عن مريض..."
+    }
+  },
+  "zatca": {
+    "title": "الربط مع هيئة الزكاة",
+    "kpi": {
+      "connectionLabel": "حالة الربط مع Fatoora",
+      "connected": "متصل",
+      "totalSent": "إجمالي الفواتير المرسلة",
+      "rejected": "فواتير مرفوضة",
+      "alerts": "تنبيهات النظام"
+    },
+    "table": {
+      "invoiceNumber": "رقم الفاتورة",
+      "time": "الوقت",
+      "type": "النوع",
+      "uuid": "رقم الـ UUID",
+      "status": "الحالة"
+    },
+    "invoiceType": {
+      "simplified": "ضريبية مبسطة",
+      "standard": "ضريبية"
+    },
+    "invoiceStatus": {
+      "accepted": "مقبول"
+    },
+    "csr": {
+      "sectionTitle": "معلومات الشهاده الرقميه (CSR)",
+      "solutionId": "الرقم التسلسلي للجهاز (Solution ID)",
+      "expiryDate": "تاريخ انتهاء الشهادة",
+      "environment": "بيئة التشغيل",
+      "production": "الإنتاجية / Production",
+      "update": "تحديث الشهادة الرقمية",
+      "modalTitle": "إنشاء طلب توقيع شهادة جديد (CSR)",
+      "infoNote": "سيتم استخدام هذه البيانات لإنشاء ملف الـ CSR المطلوب لربط النظام مع منصة فاتورة (مرحلة الربط والتكامل).",
+      "commonName": "الاسم الشائع (Common Name)",
+      "orgName": "اسم المنظمة",
+      "orgUnit": "القسم (OU)",
+      "country": "الدوله",
+      "taxCategory": "الفئة الضريبية",
+      "healthCare": "الرعاية الصحية (HealthCare)",
+      "invoiceTypes": "أنواع الفواتير المدعومة",
+      "b2c": "ضريبية مبسطة (B2C)",
+      "b2b": "ضريبية (B2B)",
+      "address": "العنوان",
+      "generate": "توليد طلب الـ CSR",
+      "cancel": "الغاء"
+    }
+  },
+  "insuranceCompanies": {
+    "title": "شركات التأمين",
+    "addCompany": "إضافة شركة تأمين",
+    "searchPlaceholder": "ابحث عن شركة تأمين",
+    "table": {
+      "logo": "شعار الشركة",
+      "name": "اسم الشركة",
+      "nphiesId": "NPHIES معرف",
+      "contractExpiry": "تاريخ انتهاء العقد",
+      "defaultCoinsurance": "نسبة التحمل الافتراضية",
+      "status": "الحالة",
+      "actions": "إجراءات"
+    },
+    "coverage": {
+      "modalTitle": "تعديل إعدادات التغطية",
+      "infoNote": "تعديل نسب التغطية والتحمل (Deductible/Co-pay) والموافقات المسبقة لكل خدمة",
+      "tabs": {
+        "medical": "الخدمات الطبية",
+        "medications": "الأدوية",
+        "radiology": "الاشعة والمختبر"
+      },
+      "resetAll": "تصفير التحمل للكل",
+      "coverAll": "تغطية 100% للكل",
+      "serviceName": "اسم الخدمة",
+      "cpt": "CPT",
+      "coveragePct": "نسبة التغطية",
+      "coinsurancePct": "نسبة التحمل",
+      "priorAuth": "موافقة مسبقة",
+      "save": "حفظ التغيرات",
+      "cancel": "الغاء"
+    }
+  },
+  "reports": {
+    "title": "التقارير والإحصاءات",
+    "revenueChart": {
+      "title": "الايردات الشهريه",
+      "subtitle": "مقارنة بالعام الماضي"
+    },
+    "patientDistribution": {
+      "title": "توزيع المرضى",
+      "male": "ذكور",
+      "female": "إناث",
+      "children": "أطفال"
+    },
+    "doctorPerformance": {
+      "title": "أداء الأطباء",
+      "patients": "مريض"
+    },
+    "qualityIndicators": {
+      "title": "مؤشرات الجودة",
+      "patientSatisfaction": "رضا المرضى",
+      "appointmentCancellation": "معدل إلغاء المواعيد",
+      "insuranceAcceptance": "نسبة قبول التأمين",
+      "avgWaitTime": "متوسط وقت الانتظار",
+      "minutes": "دقيقة"
+    },
+    "quickReports": {
+      "title": "تقارير سريعة",
+      "monthlyRevenue": "تقرير الايردات الشهري",
+      "insuranceClaims": "تقرير مطالبات التأمين",
+      "patientFlow": "تقرير حركة المرضى",
+      "doctorPerf": "أداء الأطباء",
+      "exportPdf": "تصدير تقرير شامل pdf"
+    }
+  },
+  "staff": {
+    "title": "الكوادر الطبية",
+    "addDoctor": "اضافه طبيب",
+    "searchPlaceholder": "ابحث عن طبيب او موظف...",
+    "allSpecialties": "كل التخصصات",
+    "rating": "تقييم",
+    "patientsPerMonth": "مريض/شهر",
+    "specialty": {
+      "cardiology": "قلب",
+      "surgery": "جراحة",
+      "internal": "باطنيه",
+      "pediatrics": "أطفال",
+      "neurology": "أعصاب",
+      "orthopedics": "عظام",
+      "dermatology": "جلدية",
+      "ophthalmology": "عيون"
+    }
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "sectionTitle": "إعدادات النظام",
+    "nav": {
+      "centerInfo": "معلومات المركز",
+      "nphies": "تكامل NPHIES",
+      "insurance": "شركات التأمين",
+      "specialties": "التخصصات والخدمات",
+      "users": "إدارة المستخدمين"
+    },
+    "centerInfo": {
+      "nameAr": "اسم المركز (عربي)",
+      "nameEn": "اسم المركز (إنجليزي)",
+      "licenseNumber": "رقم الترخيص الصحي",
+      "commercialReg": "رقم السجل التجاري",
+      "city": "المدينة",
+      "phone": "رقم الجوال",
+      "address": "العنوان",
+      "save": "حفظ التغييرات",
+      "comingSoon": "قريباً"
+    }
+  },
+  "user": {
+    "name": "د. أحمد المنصوري",
+    "role": "مدير المركز"
+  },
+  "clinic": {
+    "name": "مركز الشفاء الطبي",
+    "nameEn": "Al-Shifa Medical Center"
+  }
+}
