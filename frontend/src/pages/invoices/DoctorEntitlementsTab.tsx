@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Printer } from 'lucide-react'
-import { doctorEntitlements } from './mockData'
+import { doctorEntitlements, type DoctorEntitlement } from './mockData'
+import DoctorEntitlementPaymentModal from './DoctorEntitlementPaymentModal'
 
 const PERIOD_OPTIONS = [
   { value: 'may', label: 'تقرير شهري (مايو)' },
@@ -9,59 +10,72 @@ const PERIOD_OPTIONS = [
 ]
 
 export default function DoctorEntitlementsTab() {
-  const { t } = useTranslation('translation')
+  const { t, i18n } = useTranslation('translation')
   const [period, setPeriod] = useState('may')
+  const [selectedDoctor, setSelectedDoctor] = useState<DoctorEntitlement | null>(null)
+  const [isPaymentModalOpen, setIsPaymentModalOpen] = useState(false)
+
+  const isRTL = i18n.language === 'ar'
+
+  function openPaymentModal(doctor: DoctorEntitlement) {
+    setSelectedDoctor(doctor)
+    setIsPaymentModalOpen(true)
+  }
 
   return (
     <div className="space-y-4">
-      {/* Toolbar */}
-      <div className="flex items-center gap-3 flex-wrap">
-        {/* Period selector styled like a dropdown tab */}
-        <div className="flex items-center border border-gray-200 rounded-lg overflow-hidden text-sm">
+      <div className="flex flex-wrap items-center gap-3">
+        <div className="flex items-center overflow-hidden rounded-lg border border-gray-200 text-sm">
           <select
             value={period}
             onChange={(e) => setPeriod(e.target.value)}
-            className="px-3 py-2 text-gray-700 focus:outline-none bg-white appearance-none cursor-pointer"
+            className="cursor-pointer appearance-none bg-white px-3 py-2 text-gray-700 focus:outline-none"
           >
             {PERIOD_OPTIONS.map((opt) => (
-              <option key={opt.value} value={opt.value}>{opt.label}</option>
+              <option key={opt.value} value={opt.value}>
+                {opt.label}
+              </option>
             ))}
           </select>
         </div>
-        <p className="text-gray-600 font-medium text-sm">
-          كشف تسويات الأطباء - الربع الثاني ٢٠٢٥
+
+        <p className="text-sm font-medium text-gray-600">
+          {isRTL ? 'كشف تسويات الأطباء - الربع الثاني ٢٠٢٥' : 'Doctor settlement statement - Q2 2025'}
         </p>
+
         <div className="flex-1" />
-        <button className="flex items-center gap-2 border border-gray-200 text-gray-600 text-sm px-4 py-2 rounded-lg hover:bg-gray-50 transition-colors">
+
+        <button className="flex items-center gap-2 rounded-lg border border-gray-200 px-4 py-2 text-sm text-gray-600 transition-colors hover:bg-gray-50">
           <Printer size={16} />
           {t('invoices.doctorEntitlements.print')}
         </button>
-        <button className="flex items-center gap-2 bg-brand text-white text-sm font-medium px-4 py-2 rounded-lg hover:bg-brand-light transition-colors">
+
+        <button className="flex items-center gap-2 rounded-lg bg-brand px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-brand-light">
           {t('invoices.doctorEntitlements.processAll')}
         </button>
       </div>
 
-      {/* Table */}
-      <div className="bg-white rounded-xl shadow-sm overflow-hidden">
+      <div className="overflow-hidden rounded-xl bg-white shadow-sm">
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b border-gray-100">
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.doctor')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.specialty')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.serviceCount')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.totalRevenue')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.commissionPct')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.totalEntitlement')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.prepaid')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.remaining')}</th>
-              <th className="text-start text-gray-400 font-medium px-4 py-3">{t('invoices.doctorEntitlements.actions')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.doctor')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.specialty')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.serviceCount')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.totalRevenue')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.commissionPct')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.totalEntitlement')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.prepaid')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.remaining')}</th>
+              <th className="px-4 py-3 text-start font-medium text-gray-400">{t('invoices.doctorEntitlements.actions')}</th>
             </tr>
           </thead>
+
           <tbody className="divide-y divide-gray-50">
             {doctorEntitlements.map((doc) => (
-              <tr key={doc.id} className="hover:bg-gray-50 transition-colors">
+              <tr key={doc.id} className="transition-colors hover:bg-gray-50">
                 <td className="px-4 py-3 font-medium text-brand">{doc.id}</td>
-                <td className="px-4 py-3 text-green-600 font-medium">{doc.specialty}</td>
+                <td className="px-4 py-3 font-medium text-green-600">{doc.specialty}</td>
                 <td className="px-4 py-3 text-gray-700">{doc.serviceCount}</td>
                 <td className="px-4 py-3 text-gray-800">{doc.totalRevenue.toLocaleString()} ر.س</td>
                 <td className="px-4 py-3 text-gray-700">{doc.commissionPct}%</td>
@@ -71,7 +85,10 @@ export default function DoctorEntitlementsTab() {
                   {doc.remaining.toLocaleString()} ر.س
                 </td>
                 <td className="px-4 py-3">
-                  <button className="text-xs bg-brand text-white font-medium px-3 py-1.5 rounded-lg hover:bg-brand-light transition-colors whitespace-nowrap">
+                  <button
+                    onClick={() => openPaymentModal(doc)}
+                    className="whitespace-nowrap rounded-lg bg-brand px-3 py-1.5 text-xs font-medium text-white transition-colors hover:bg-brand-light"
+                  >
                     {t('invoices.doctorEntitlements.pay')}
                   </button>
                 </td>
@@ -80,6 +97,12 @@ export default function DoctorEntitlementsTab() {
           </tbody>
         </table>
       </div>
+
+      <DoctorEntitlementPaymentModal
+        doctor={selectedDoctor}
+        isOpen={isPaymentModalOpen}
+        onClose={() => setIsPaymentModalOpen(false)}
+      />
     </div>
   )
 }

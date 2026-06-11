@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Search } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 import { insuranceClaims } from './mockData'
 import type { ClaimStatus } from './mockData'
 
@@ -28,6 +29,7 @@ export default function InsuranceClaimsTab() {
   })
 
   const companies = [...new Set(insuranceClaims.map((c) => c.insuranceCompany))]
+  const navigate = useNavigate()
 
   return (
     <div className="space-y-4">
@@ -97,14 +99,17 @@ export default function InsuranceClaimsTab() {
                 </td>
                 <td className="px-4 py-3">
                   {claim.status === 'rejected' ? (
-                    <button className="text-xs bg-amber-100 text-amber-700 font-medium px-3 py-1.5 rounded-lg hover:bg-amber-200 transition-colors">
-                      {t('invoices.claims.resubmit')}
-                    </button>
-                  ) : (
-                    <button className="text-xs border border-gray-200 text-gray-600 px-3 py-1.5 rounded-lg hover:bg-gray-50 transition-colors">
-                      {t('invoices.claims.details')}
-                    </button>
-                  )}
+                      <button className="text-xs bg-amber-100 text-amber-700 font-medium px-3 py-1.5 rounded-lg hover:bg-amber-200 transition-colors">
+                        {t('invoices.claims.resubmit')}
+                      </button>
+                    ) : (
+                      <button
+                        onClick={() => navigate(`/invoices/claims/${claim.id}`)}
+                        className="text-xs border border-gray-200 text-gray-600 px-3 py-1.5 rounded-lg hover:bg-gray-50 transition-colors"
+                      >
+                        {t('invoices.claims.details')}
+                      </button>
+                    )}
                 </td>
               </tr>
             ))}

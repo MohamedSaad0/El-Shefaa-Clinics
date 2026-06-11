@@ -11,6 +11,7 @@ const PAGE_TITLES: Record<string, string> = {
   '/appointments': 'appointments.title',
   '/records':      'records.title',
   '/invoices':     'invoices.title',
+  '/invoices/new': 'invoices.addTitle',
   '/zakat':        'zatca.title',
   '/insurance':    'insuranceCompanies.title',
   '/reports':      'reports.title',
@@ -19,11 +20,16 @@ const PAGE_TITLES: Record<string, string> = {
 }
 
 export default function AppLayout() {
-  const { t } = useTranslation('translation')
+  const { t, i18n } = useTranslation('translation')
   const location = useLocation()
 
-  const titleKey = PAGE_TITLES[location.pathname] ?? 'nav.dashboard'
-  const pageTitle = t(titleKey)
+  const titleKey =
+    PAGE_TITLES[location.pathname] ??
+    (location.pathname.startsWith('/invoices/claims/') ? 'invoices.title' : 'nav.dashboard')
+
+  const pageTitle = location.pathname.startsWith('/invoices/accounts/')
+    ? (i18n.language === 'ar' ? 'كشف حساب المريض' : 'Patient Account Statement')
+    : t(titleKey)
 
   return (
     // flex-row-reverse makes the sidebar appear on the right in RTL.

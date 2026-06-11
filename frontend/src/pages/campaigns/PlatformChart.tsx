@@ -35,38 +35,33 @@ function CustomTooltip({ active, payload, label }: {
 
 export default function PlatformChart() {
   return (
-    // ResponsiveContainer makes the chart fill its parent width automatically
-    <ResponsiveContainer width="100%" height={280}>
+    <ResponsiveContainer width="100%" height={390}>
       <BarChart
         data={platformChartData}
-        // Give space for Y-axis labels and bar labels
-        margin={{ top: 10, right: 20, left: 0, bottom: 0 }}
-        barCategoryGap="35%"
+        margin={{ top: 10, right: 24, left: 12, bottom: 6 }}
+        barCategoryGap="24%"
       >
-        {/* Subtle horizontal grid lines */}
         <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#E5E7EB" />
 
         <XAxis
           dataKey="platform"
           axisLine={false}
           tickLine={false}
-          tick={{ fontSize: 12, fill: '#6B7280' }}
+          tick={{ fontSize: 13, fill: '#6B7280' }}
         />
 
-        {/* Y-axis shows percentage ticks from 0% to 8% */}
         <YAxis
           tickFormatter={(v) => `${v}%`}
           axisLine={false}
           tickLine={false}
-          tick={{ fontSize: 12, fill: '#6B7280' }}
+          tick={{ fontSize: 13, fill: '#6B7280' }}
           domain={[0, 8]}
           ticks={[0, 1, 2, 3, 4, 5, 6, 7, 8]}
         />
 
         <Tooltip content={<CustomTooltip />} cursor={{ fill: 'rgba(0,0,0,0.04)' }} />
 
-        {/* Each bar gets its own fill color from the data via <Cell> */}
-        <Bar dataKey="value" radius={[4, 4, 0, 0]}>
+        <Bar dataKey="value" radius={[10, 10, 0, 0]}>
           {platformChartData.map((entry, index) => (
             <Cell key={`cell-${index}`} fill={entry.fill} />
           ))}

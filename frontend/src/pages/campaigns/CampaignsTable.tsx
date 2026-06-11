@@ -1,93 +1,76 @@
-import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Search, Plus } from 'lucide-react'
-import { campaigns } from './mockData'
+import type { Campaign } from './mockData'
 import StatusBadge from './StatusBadge'
 
-export default function CampaignsTable() {
-  const { t } = useTranslation()
-  const [search, setSearch] = useState('')
+interface CampaignsTableProps {
+  rows: Campaign[]
+}
 
-  const filtered = campaigns.filter(
-    (c) =>
-      c.name.includes(search) ||
-      c.platform.toLowerCase().includes(search.toLowerCase()),
-  )
+export default function CampaignsTable({ rows }: CampaignsTableProps) {
+  const { t, i18n } = useTranslation('translation')
+
+  const isArabic = i18n.language === 'ar'
+  const numberLocale = isArabic ? 'ar-SA' : 'en-US'
+  const emptyMessage = isArabic ? 'لا توجد حملات لهذا المركز' : 'No campaigns for this center'
+  const currencySuffix = isArabic ? 'ر.س' : 'SAR'
 
   return (
-    <div>
-      {/*
-        In RTL flex, the FIRST child appears on the RIGHT and LAST on the LEFT.
-        Search (first) → RIGHT side.  New Campaign button (last) → LEFT side.
-        This matches the Figma where search is on the right and button is on the left.
-      */}
-      
-      <div className="flex items-center mb-4 gap-3">
-        <div className="relative flex-1 ">
-          {/* end-3 = physical left in RTL, which is where the icon sits in the Figma */}
-          <input
-            type="text"
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-            placeholder={t('campaigns.table.searchPlaceholder')}
-            className="border border-gray-200 rounded-lg pe-9 ps-15 py-2 text-sm w-full focus:outline-none focus:ring-2 focus:ring-green-200 bg-white"
-          />
-          <Search size={16} className="absolute top-2.5 start-10 text-gray-400" />
-        </div>
-
-        <button className="flex items-center gap-2 text-sm text-white px-4 py-2 rounded-lg bg-brand whitespace-nowrap">
-          <Plus size={14} />
-          {t('campaigns.table.newCampaign')}
-        </button>
+    <div className="overflow-hidden rounded-[28px] border border-[#D9E5EC] bg-white shadow-[0_14px_35px_rgba(15,23,42,0.06)]">
+      <div className="px-8 py-6">
+        <h2 className="text-right text-[1.95rem] font-bold text-[#0F172A]">
+          {t('campaigns.table.title')}
+        </h2>
       </div>
 
-      <div className="bg-white rounded-xl shadow-sm overflow-hidden">
-        <div className="px-6 py-5 border-b border-gray-100">
-          <h2 className="font-bold text-gray-800 text-start">{t('campaigns.table.title')}</h2>
-        </div>
-
-        <table className="w-full text-sm">
+      <div className="overflow-x-auto px-6 pb-8">
+        <table className="w-full min-w-[860px] text-sm">
           <thead>
-            <tr className="text-gray-500 border-b border-gray-100">
-              {/*
-                text-start = text-align: start.
-                In RTL this resolves to right-aligned (natural for Arabic).
-                In LTR this resolves to left-aligned (natural for English).
-              */}
-              <th className="px-6 py-4 text-start font-medium">{t('campaigns.table.campaign')}</th>
-              <th className="px-6 py-4 text-start font-medium">{t('campaigns.table.platform')}</th>
-              <th className="px-6 py-4 text-start font-medium">{t('campaigns.table.goal')}</th>
-              <th className="px-6 py-4 text-start font-medium">{t('campaigns.table.status')}</th>
-              <th className="px-6 py-4 text-start font-medium">{t('campaigns.table.budget')}</th>
-              <th className="px-6 py-4 text-start font-medium">{t('campaigns.table.spent')}</th>
-              <th className="px-6 py-4 text-start font-medium">{t('campaigns.table.actions')}</th>
+            <tr className="border-b border-[#D9E5EC] bg-[#F8FBFC] text-[#8FA1B7]">
+              <th className="px-5 py-4 text-right font-medium">{t('campaigns.table.campaign')}</th>
+              <th className="px-5 py-4 text-right font-medium">{t('campaigns.table.platform')}</th>
+              <th className="px-5 py-4 text-right font-medium">{t('campaigns.table.goal')}</th>
+              <th className="px-5 py-4 text-right font-medium">{t('campaigns.table.status')}</th>
+              <th className="px-5 py-4 text-right font-medium">{t('campaigns.table.budget')}</th>
+              <th className="px-5 py-4 text-right font-medium">{t('campaigns.table.spent')}</th>
+              <th className="px-5 py-4 text-right font-medium">{t('campaigns.table.actions')}</th>
             </tr>
           </thead>
+
           <tbody>
-            {filtered.map((c) => (
-              <tr key={c.id} className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
-                <td className="px-6 py-4 font-medium text-gray-800 text-start">{c.name}</td>
-                <td className="px-6 py-4 text-gray-600 text-start">{c.platform}</td>
-                <td className="px-6 py-4 text-gray-600 text-start">
-                  {t(`campaigns.goals.${c.goal}`)}
-                </td>
-                <td className="px-6 py-4 text-start">
-                  <StatusBadge status={c.status} />
-                </td>
-                {/* whitespace-nowrap prevents budget/spent from breaking mid-number */}
-                <td className="px-6 py-4 text-gray-600 text-start whitespace-nowrap">
-                  {c.budget.toLocaleString('ar-SA')} ر.س
-                </td>
-                <td className="px-6 py-4 text-gray-600 text-start whitespace-nowrap">
-                  {c.spent.toLocaleString('ar-SA')} ر.س
-                </td>
-                <td className="px-6 py-4 text-start">
-                  <button className="text-xs border border-gray-200 px-3 py-1.5 rounded-lg hover:bg-gray-50 transition-colors whitespace-nowrap">
-                    {t('campaigns.table.statistics')}
-                  </button>
+            {rows.length === 0 ? (
+              <tr>
+                <td colSpan={7} className="px-5 py-8 text-center text-[#94A3B8]">
+                  {emptyMessage}
                 </td>
               </tr>
-            ))}
+            ) : (
+              rows.map((campaign) => (
+                <tr
+                  key={campaign.id}
+                  className="border-b border-[#E6EEF3] text-[#0F172A] transition-colors last:border-b-0 hover:bg-[#FBFDFE]"
+                >
+                  <td className="px-5 py-6 text-right font-semibold">{campaign.name}</td>
+                  <td className="px-5 py-6 text-right text-[#334155]">{campaign.platform}</td>
+                  <td className="px-5 py-6 text-right text-[#334155]">
+                    {t(`campaigns.goals.${campaign.goal}`)}
+                  </td>
+                  <td className="px-5 py-6 text-right">
+                    <StatusBadge status={campaign.status} />
+                  </td>
+                  <td className="px-5 py-6 text-right text-[#334155]">
+                    {campaign.budget.toLocaleString(numberLocale)} {currencySuffix}
+                  </td>
+                  <td className="px-5 py-6 text-right text-[#334155]">
+                    {campaign.spent.toLocaleString(numberLocale)} {currencySuffix}
+                  </td>
+                  <td className="px-5 py-6 text-right">
+                    <button className="rounded-full border border-[#D7E2EA] bg-white px-5 py-2 text-xs font-medium text-[#64748B] transition-colors hover:bg-slate-50">
+                      {t('campaigns.table.statistics')}
+                    </button>
+                  </td>
+                </tr>
+              ))
+            )}
           </tbody>
         </table>
       </div>

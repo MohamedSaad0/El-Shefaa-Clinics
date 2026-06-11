@@ -85,6 +85,50 @@
       "conversions": "التحويلات",
       "clicks": "النقرات"
     }
+    ,
+    "modal": {
+      "title": "Ø§Ø¶Ø§ÙÙ‡ Ø­Ù…Ù„Ù‡",
+      "close": "Ø¥ØºÙ„Ø§Ù‚",
+      "name": "Ø§Ø³Ù… Ø§Ù„Ù…Ù„Ù‡",
+      "platform": "Ù†ÙˆØ¹ Ø§Ù„Ù…Ù†ØµÙ‡",
+      "goal": "Ø§Ù„Ù‡Ø¯Ù",
+      "status": "Ø­Ø§Ù„Ù‡ Ø§Ù„Ø­Ù…Ù„Ù‡",
+      "startDate": "ØªØ§Ø±ÙŠØ® Ø§Ù„Ø¨Ø¯Ø§ÙŠÙ‡",
+      "endDate": "ØªØ§Ø±ÙŠØ® Ø§Ù„Ù†Ù‡Ø§ÙŠÙ‡",
+      "budget": "Ø§Ù„Ù…ÙŠØ²Ø§Ù†ÙŠÙ‡",
+      "agreement": "Ø§Ù„Ø§ØªÙØ§Ù‚",
+      "objective": "Ù‡Ø¯Ù Ø§Ù„Ø­Ù…Ù„Ù‡",
+      "submit": "Ø§Ø¶Ø§ÙÙ‡ Ø­Ù…Ù„Ù‡",
+      "cancel": "Ø§Ù„ØºØ§Ø¡",
+      "placeholders": {
+        "name": "Ø¹Ø±Ø¶ Ø±Ù…Ø¶Ø§Ù†",
+        "budget": "1,400 Ø±.Ø³",
+        "agreement": "400",
+        "objective": "Ø§ÙƒØªØ¨ Ù‡Ø¯Ù Ø§Ù„Ø­Ù…Ù„Ù‡"
+      }
+    }
+    ,
+    "modal": {
+      "title": "اضافه حمله",
+      "close": "إغلاق",
+      "name": "اسم الحمله",
+      "platform": "نوع المنصه",
+      "goal": "الهدف",
+      "status": "حاله الحمله",
+      "startDate": "تاريخ البدايه",
+      "endDate": "تاريخ النهايه",
+      "budget": "الميزانيه",
+      "agreement": "الاتفاق",
+      "objective": "هدف الحمله",
+      "submit": "اضافه حمله",
+      "cancel": "الغاء",
+      "placeholders": {
+        "name": "عرض رمضان",
+        "budget": "1,400 ر.س",
+        "agreement": "400",
+        "objective": "اكتب هدف الحمله"
+      }
+    }
   },
   "patients": {
     "title": "إداره المرضى",
@@ -222,11 +266,27 @@
       "title": "الأمراض المزمنة والتشخيصات",
       "addBtn": "اضافة +",
       "diagnosis": "تشخيص",
-      "icd10": "ICD-10"
+      "icd10": "ICD-10",
+      "modal": {
+        "title": "إضافة مرض مزمن",
+        "diseaseName": "اسم المرض أوالتشخيص",
+        "icd10Code": "كود التشخيص (ICD-10)",
+        "status": "الحالة الحالية",
+        "diseaseType": "نوع الحاله",
+        "diagnosisDate": "تاريخ التشخيص",
+        "medicalNotes": "ملاحظات طبية",
+        "save": "حفظ التشخيص",
+        "cancel": "إلغاء",
+        "placeholder": "البحث عن كود ICD-10"
+      }
     },
     "diagnosisStatus": {
       "ongoing": "مستمر",
       "warning": "تحذير"
+    },
+    "diseaseType": {
+      "chronic": "مزمن",
+      "infectious": "معدى"
     },
     "comingSoon": "قريباً"
   },
@@ -284,6 +344,7 @@
   },
   "invoices": {
     "title": "الفواتير والتأمين",
+    "addTitle": "إضافة فاتورة",
     "kpi": {
       "totalInvoices": "إجمالي الفواتير هذا الشهر",
       "collected": "المبالغ المحصلة",
@@ -302,6 +363,8 @@
       "patientName": "اسم المريض",
       "date": "التاريخ",
       "services": "الخدمات",
+      "price": "السعر",
+      "qty": "الكمية",
       "amount": "المبلغ",
       "taxPct": "الضريبة(%)",
       "total": "الإجمالي",
@@ -385,6 +448,60 @@
       "printVoucher": "طباعة السند",
       "export": "تصدير سجل المدفوعات (PDF)",
       "searchPlaceholder": "ابحث عن مريض..."
+    }
+    ,
+    "summary": {
+      "title": "ملخص الفاتورة",
+      "subtotal": "المجموع",
+      "discount": "الخصم",
+      "tax": "الضريبة",
+      "coverage": "تغطية التأمين",
+      "patientShare": "مساهمة المريض",
+      "total": "المجموع الكلّي"
+    },
+    "approval": {
+      "number": "رقم الموافقة",
+      "date": "تاريخ الموافقة"
+    },
+    "patient": {
+      "title": "معلومات المريض",
+      "fileNumber": "رقم الملف"
+    },
+    "actions": {
+      "issueInvoice": "استخراج الفاتورة",
+      "saveDraft": "حفظ كمسودة",
+      "cancel": "إلغاء العملية",
+      "downloadPdf": "تحميل pdf",
+      "print": "طباعة المطالبة"
+    },
+    "form": {
+      "invoiceInfo": "معلومات الفاتورة",
+      "date": "تاريخ الفاتورة",
+      "number": "رقم الفاتورة",
+      "time": "الوقت",
+      "type": "نوع الفاتورة",
+      "paymentStatus": "حالة الدفع",
+      "patientInfo": "معلومات المريض",
+      "patientName": "اسم المريض",
+      "doctor": "الطبيب المعالج",
+      "insurance": "شركة التأمين",
+      "discountPct": "نسبة التخفيض(%)",
+      "coPayment": "نسبة التحمل",
+      "servicesTitle": "الخدمات الطبية",
+      "addService": "إضافة خدمة",
+      "modal": {
+        "title": "اضافة خدمة",
+        "serviceLabel": "الخدمة الطبية",
+        "serviceOption_consult": "كشف استشاري",
+        "serviceOption_followup": "زيارة متابعة",
+        "serviceOption_lab": "فحص مختبري",
+        "description": "الوصف",
+        "price": "السعر",
+        "qty": "الكمية",
+        "total": "الإجمالي",
+        "add": "اضافة خدمة",
+        "cancel": "الغاء"
+      }
     }
   },
   "zatca": {

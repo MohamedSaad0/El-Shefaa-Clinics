@@ -142,6 +142,9 @@ export default function DashboardPage() {
       {/* ── Claims + Specialties row ──────────────────────────────────────── */}
       <div className="grid grid-cols-2 gap-4">
 
+        {/* Specialties Donut */}
+        <SpecialtiesChart />
+
         {/* Insurance Claims horizontal bar list */}
         <div className="bg-white rounded-xl shadow-sm p-6">
           <h3 className="font-bold text-gray-800 text-start mb-5">{t('dashboard.insuranceClaims.title')}</h3>
@@ -149,8 +152,8 @@ export default function DashboardPage() {
             {insuranceClaimsByCompany.map((item) => (
               <div key={item.company} className="space-y-1.5">
                 <div className="flex items-center justify-between text-sm">
-                  <span className="font-medium text-gray-400">{item.count} {t('dashboard.insuranceClaims.claims')}</span>
-                  <span className="text-gray-700">{item.company}</span>
+                  <span className="font-medium text-gray-400">{item.company} </span>
+                  <span className="text-gray-700">{item.count} {t('dashboard.insuranceClaims.claims')}</span>
                 </div>
                 <div className="h-2 bg-gray-100 rounded-full overflow-hidden">
                   <div
@@ -166,47 +169,12 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        {/* Specialties Donut */}
-        <SpecialtiesChart />
       </div>
 
       {/* ── Today's Appointments + Financial Summary row ──────────────────── */}
       <div className="grid grid-cols-2 gap-4">
 
-        {/* Today's Appointments */}
-        <div className="bg-white rounded-xl shadow-sm p-6">
-          <h3 className="font-bold text-gray-800 text-start mb-4">{t('dashboard.todayAppointments.title')}</h3>
-          <div className="space-y-4">
-            {todayAppointments.map((appt) => {
-              const statusInfo = APPT_STATUS[appt.status]
-              const dotClass = APPT_DOT[appt.status]
-              return (
-                <div key={appt.id} className="flex items-center justify-between">
-                  {/* Time + status */}
-                  <div className="flex flex-col items-start gap-1 min-w-[70px]">
-                    <span className="text-sm font-medium text-gray-700">{appt.time}</span>
-                    <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${statusInfo.className}`}>
-                      {statusInfo.label}
-                    </span>
-                  </div>
-
-                  {/* Patient + doctor */}
-                  <div className="flex-1 text-end">
-                    <div className="flex items-center justify-end gap-2">
-                      <span className="font-semibold text-gray-800 text-sm">{appt.patient}</span>
-                      <span className={`w-2.5 h-2.5 rounded-full flex-shrink-0 ${dotClass}`} />
-                    </div>
-                    <p className="text-xs text-gray-400 mt-0.5">
-                      {appt.doctor} — {appt.specialty}
-                    </p>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-        </div>
-
-        {/* Financial Summary */}
+      {/* Financial Summary */}
         <div className="bg-white rounded-xl shadow-sm p-6">
           <h3 className="font-bold text-gray-800 text-start mb-4">{t('dashboard.financialSummary.title')}</h3>
           <div className="space-y-3">
@@ -221,8 +189,43 @@ export default function DashboardPage() {
             ))}
           </div>
         </div>
-      </div>
 
+
+        {/* Today's Appointments */}
+        <div className="bg-white rounded-xl shadow-sm p-6">
+          <h3 className="font-bold text-gray-800 text-start mb-4">{t('dashboard.todayAppointments.title')}</h3>
+          <div className="space-y-4">
+            {todayAppointments.map((appt) => {
+              const statusInfo = APPT_STATUS[appt.status]
+              const dotClass = APPT_DOT[appt.status]
+              return (
+                <div key={appt.id} className="flex items-center justify-between">
+
+                  {/* Patient + doctor */}
+                  <div className="flex-1 text-start">
+                    <div className="flex items-center justify-start gap-2">
+                      <span className={`w-2.5 h-2.5 rounded-full flex-shrink-0 ${dotClass}`} />
+                      <span className="font-semibold text-gray-800 text-sm">{appt.patient}</span>
+                    </div>
+                    <p className="text-xs text-gray-400 mt-0.5">
+                      {appt.doctor} — {appt.specialty}
+                    </p>
+                  </div>
+
+                   {/* Time + status */}
+                  <div className="flex flex-col items-start gap-1 min-w-[70px]">
+                    <span className="text-sm font-medium text-gray-700">{appt.time}</span>
+                    <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${statusInfo.className}`}>
+                      {statusInfo.label}
+                    </span>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+
+      </div>
       {/* ── Insurance Contracts ───────────────────────────────────────────── */}
       <InsuranceContracts />
     </div>

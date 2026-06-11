@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Search, Download, UserPlus, Printer } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 import { invoices } from './mockData'
 import type { InvoiceStatus } from './mockData'
 
@@ -13,6 +14,7 @@ const STATUS_STYLES: Record<InvoiceStatus, string> = {
 
 export default function InvoicesTab() {
   const { t } = useTranslation('translation')
+  const navigate = useNavigate()
   const [search, setSearch] = useState('')
   const [statusFilter, setStatusFilter] = useState<string>('all')
 
@@ -29,7 +31,10 @@ export default function InvoicesTab() {
     <div className="space-y-4">
       {/* Toolbar */}
       <div className="flex items-center gap-3 flex-wrap">
-        <button className="flex items-center gap-2 bg-brand text-white text-sm font-medium px-4 py-2 rounded-lg hover:bg-brand-light transition-colors">
+        <button
+          onClick={() => navigate('/invoices/new')}
+          className="flex items-center gap-2 bg-brand text-white text-sm font-medium px-4 py-2 rounded-lg hover:bg-brand-light transition-colors"
+        >
           <UserPlus size={16} />
           {t('invoices.table.newInvoice')}
         </button>

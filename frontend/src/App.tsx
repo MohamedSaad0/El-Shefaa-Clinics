@@ -6,6 +6,9 @@ import PatientsPage from './pages/patients/PatientsPage'
 import AppointmentsPage from './pages/appointments/AppointmentsPage'
 import MedicalRecordsPage from './pages/records/MedicalRecordsPage'
 import InvoicesPage from './pages/invoices/InvoicesPage'
+import InsuranceClaimDetailPage from './pages/invoices/InsuranceClaimDetailPage'
+import AddInvoicePage from './pages/invoices/AddInvoicePage'
+import PatientAccountStatementPage from './pages/invoices/PatientAccountStatementPage'
 import ZakatPage from './pages/zakat/ZakatPage'
 import InsuranceCompaniesPage from './pages/insurance/InsuranceCompaniesPage'
 import ReportsPage from './pages/reports/ReportsPage'
@@ -63,6 +66,30 @@ export default function App() {
             element={
               <ErrorBoundary>
                 <InvoicesPage />
+              </ErrorBoundary>
+            }
+          />
+          <Route
+            path="invoices/claims/:id"
+            element={
+              <ErrorBoundary>
+                <InsuranceClaimDetailPage />
+              </ErrorBoundary>
+            }
+          />
+          <Route
+            path="invoices/new"
+            element={
+              <ErrorBoundary>
+                <AddInvoicePage />
+              </ErrorBoundary>
+            }
+          />
+          <Route
+            path="invoices/accounts/:id"
+            element={
+              <ErrorBoundary>
+                <PatientAccountStatementPage />
               </ErrorBoundary>
             }
           />

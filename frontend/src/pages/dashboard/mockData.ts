@@ -52,10 +52,10 @@ export const insuranceClaimsByCompany: InsuranceClaim[] = [
 // ── Specialty Donut Chart ──────────────────────────────────────────────────
 
 export const specialtiesData: Specialty[] = [
+  { name: 'أطفال',  value: 12, color: '#EF4444' },
   { name: 'عظام', value: 38, color: '#0D9488' },
   { name: 'قلب',  value: 28, color: '#22C55E' },
-  { name: 'أطفال', value: 22, color: '#3B82F6' },
-  { name: 'جلد',  value: 12, color: '#EF4444' },
+  { name: 'جلد', value: 22, color: '#3B82F6' },
 ]
 
 // ── Today's Appointments ───────────────────────────────────────────────────

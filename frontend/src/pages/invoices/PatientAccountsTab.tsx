@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Search, BarChart2 } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 import { patientAccounts } from './mockData'
 import type { AccountStatus } from './mockData'
 
@@ -13,6 +14,7 @@ export default function PatientAccountsTab() {
   const { t } = useTranslation('translation')
   const [search, setSearch] = useState('')
   const [balanceFilter, setBalanceFilter] = useState('all')
+  const navigate = useNavigate()
 
   const filtered = patientAccounts.filter((acc) => {
     const matchesSearch = search === '' || acc.patient.includes(search)
@@ -83,7 +85,10 @@ export default function PatientAccountsTab() {
                   </span>
                 </td>
                 <td className="px-4 py-3">
-                  <button className="text-xs border border-gray-200 text-gray-600 px-3 py-1.5 rounded-lg hover:bg-gray-50 transition-colors">
+                  <button
+                    onClick={() => navigate(`/invoices/accounts/${acc.id}`)}
+                    className="text-xs border border-gray-200 text-gray-600 px-3 py-1.5 rounded-lg hover:bg-gray-50 transition-colors"
+                  >
                     {t('invoices.patientAccounts.statement')}
                   </button>
                 </td>

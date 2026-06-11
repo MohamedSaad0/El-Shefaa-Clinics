@@ -1,21 +1,26 @@
-// ---------------------------------------------------------------------------
-// All static mock data for the Campaigns page.
-// In a real app, this would come from an API. For now we define the shape
-// (TypeScript interfaces) and the data in one file.
-// ---------------------------------------------------------------------------
-
 export type CampaignStatus = 'active' | 'scheduled' | 'expired'
 export type CampaignGoal = 'conversions' | 'clicks'
 export type Platform = 'META' | 'SNAPCHAT' | 'GOOGLE ADS' | 'TIKTOK'
 
 export interface Campaign {
   id: string
+  centerId: string
   name: string
   platform: Platform
   goal: CampaignGoal
   status: CampaignStatus
   budget: number
   spent: number
+}
+
+export interface Center {
+  id: string
+  name: string
+  code: string
+  phone: string
+  email: string
+  city: string
+  address: string
 }
 
 export interface ROIRow {
@@ -27,7 +32,7 @@ export interface ROIRow {
   cpa: number | null
   avgLtv: number
   revenue: number
-  roi: number // percentage, e.g. -100 means -100%
+  roi: number
 }
 
 export interface Lead {
@@ -50,7 +55,7 @@ export interface InsuranceContract {
 
 export interface KpiData {
   id: string
-  labelKey: string   // i18n key
+  labelKey: string
   value: string
   accentColor: string
   iconBg: string
@@ -58,57 +63,100 @@ export interface KpiData {
 
 export interface PlatformBar {
   platform: string
-  value: number   // percentage
+  value: number
   fill: string
 }
-
-// ── KPI Cards ──────────────────────────────────────────────────────────────
 
 export const kpiData: KpiData[] = [
   {
     id: 'ltv',
     labelKey: 'campaigns.kpi.ltv',
-    value: '0 ر.س',
-    accentColor: '#22C55E',
-    iconBg: '#DCFCE7',
+    value: '٥ ر.س',
+    accentColor: '#157A6E',
+    iconBg: '#E8F7F2',
   },
   {
     id: 'clicks',
     labelKey: 'campaigns.kpi.totalClicks',
     value: '٨,٢١٠',
-    accentColor: '#3B82F6',
-    iconBg: '#DBEAFE',
+    accentColor: '#1992FF',
+    iconBg: '#EFF7FF',
   },
   {
     id: 'leads',
     labelKey: 'campaigns.kpi.newLeads',
     value: '٤٣٢',
-    accentColor: '#22C55E',
-    iconBg: '#DCFCE7',
+    accentColor: '#157A6E',
+    iconBg: '#EAF8F4',
   },
   {
     id: 'roi',
     labelKey: 'campaigns.kpi.roi',
     value: '0.0x',
-    accentColor: '#F59E0B',
-    iconBg: '#FEF3C7',
+    accentColor: '#D97706',
+    iconBg: '#FFF2CC',
   },
 ]
 
-// ── Platform Bar Chart ─────────────────────────────────────────────────────
-
 export const platformChartData: PlatformBar[] = [
-  { platform: 'Facebook / Meta', value: 6.2, fill: '#3B82F6' },
-  { platform: 'Snapchat', value: 3.8, fill: '#EAB308' },
-  { platform: 'Google Ads', value: 7.5, fill: '#1D4ED8' },
-  { platform: 'TikTok', value: 4.1, fill: '#EC4899' },
+  { platform: 'Facebook / Meta', value: 5.8, fill: '#2675E0' },
+  { platform: 'Snapchat', value: 4.1, fill: '#D2CF00' },
+  { platform: 'Google Ads', value: 7.5, fill: '#2258BB' },
+  { platform: 'TikTok', value: 3.1, fill: '#E91E63' },
 ]
 
-// ── Active Campaigns ───────────────────────────────────────────────────────
+export const centers: Center[] = [
+  {
+    id: '1',
+    name: 'اسم المركز (1)',
+    code: 'CTR-1201',
+    phone: '0112045001',
+    email: 'center1@gmail.com',
+    city: 'الرياض',
+    address: 'حي الندى',
+  },
+  {
+    id: '2',
+    name: 'اسم المركز (2)',
+    code: 'CTR-1202',
+    phone: '0112045002',
+    email: 'center2@gmail.com',
+    city: 'الخبر',
+    address: 'حي البندرية',
+  },
+  {
+    id: '3',
+    name: 'اسم المركز (3)',
+    code: 'CTR-1203',
+    phone: '0112045003',
+    email: 'center3@gmail.com',
+    city: 'جدة',
+    address: 'حي الروضة',
+  },
+  {
+    id: '4',
+    name: 'اسم المركز (4)',
+    code: 'CTR-1204',
+    phone: '0112045004',
+    email: 'center4@gmail.com',
+    city: 'الرياض',
+    address: 'حي النخيل',
+  },
+  {
+    id: '5',
+    name: 'اسم المركز (5)',
+    code: 'CTR-1205',
+    phone: '0112045005',
+    email: 'center5@gmail.com',
+    city: 'مكة',
+    address: 'حي الزاهر',
+  },
+]
 
 export const campaigns: Campaign[] = [
   {
     id: '1',
+    centerId: '4',
     name: 'عرض رمضان',
     platform: 'META',
     goal: 'conversions',
@@ -118,7 +166,8 @@ export const campaigns: Campaign[] = [
   },
   {
     id: '2',
-    name: 'حمله الجلديه',
+    centerId: '4',
+    name: 'حملة الجلدية',
     platform: 'SNAPCHAT',
     goal: 'clicks',
     status: 'scheduled',
@@ -127,6 +176,7 @@ export const campaigns: Campaign[] = [
   },
   {
     id: '3',
+    centerId: '4',
     name: 'زراعة الأسنان',
     platform: 'GOOGLE ADS',
     goal: 'conversions',
@@ -135,8 +185,6 @@ export const campaigns: Campaign[] = [
     spent: 500,
   },
 ]
-
-// ── ROI Analysis ───────────────────────────────────────────────────────────
 
 export const roiData: ROIRow[] = [
   {
@@ -174,8 +222,6 @@ export const roiData: ROIRow[] = [
   },
 ]
 
-// ── Leads ──────────────────────────────────────────────────────────────────
-
 export const leads: Lead[] = [
   {
     id: '1',
@@ -203,13 +249,11 @@ export const leads: Lead[] = [
   },
 ]
 
-// ── Insurance Contracts ────────────────────────────────────────────────────
-
 export const insuranceContracts: InsuranceContract[] = [
   {
     id: '1',
     company: 'التعاونية (Tawuniya)',
-    code: 'INS-TAW-002١٥/٠٦/٢٠٢٥.(Tawuniya)%',
+    code: 'INS-TAW-0021/06/2025.(Tawuniya)%',
     status: 'active',
     avatarLetter: 'T',
     avatarColor: '#0D9488',
@@ -217,7 +261,7 @@ export const insuranceContracts: InsuranceContract[] = [
   {
     id: '2',
     company: 'ميدغلف (Medgulf)',
-    code: 'INS-MED-003٣/١١/٢٠٢٥.(Medgulf)%',
+    code: 'INS-MED-0033/11/2025.(Medgulf)%',
     status: 'active',
     avatarLetter: 'M',
     avatarColor: '#F59E0B',
@@ -225,9 +269,9 @@ export const insuranceContracts: InsuranceContract[] = [
   {
     id: '3',
     company: 'ملاذ للتأمين',
-    code: 'INS-MAL-004١٢/٣/٢٠٢٥.(Malath)%',
+    code: 'INS-MAL-00412/03/2025.(Malath)%',
     status: 'expired',
     avatarLetter: 'L',
-    avatarColor: '#3B82F6',
+    avatarColor: '#0EA5E9',
   },
 ]

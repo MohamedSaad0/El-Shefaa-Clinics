@@ -84,6 +84,27 @@
     "goals": {
       "conversions": "Conversions",
       "clicks": "Clicks"
+    },
+    "modal": {
+      "title": "Add Campaign",
+      "close": "Close",
+      "name": "Campaign Name",
+      "platform": "Platform Type",
+      "goal": "Goal",
+      "status": "Campaign Status",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "budget": "Budget",
+      "agreement": "Agreement",
+      "objective": "Campaign Objective",
+      "submit": "Add Campaign",
+      "cancel": "Cancel",
+      "placeholders": {
+        "name": "Ramadan Offer",
+        "budget": "1,400 SAR",
+        "agreement": "400",
+        "objective": "Write the campaign objective"
+      }
     }
   },
   "patients": {
@@ -222,7 +243,19 @@
       "title": "Chronic Diseases & Diagnoses",
       "addBtn": "Add +",
       "diagnosis": "Diagnosed",
-      "icd10": "ICD-10"
+      "icd10": "ICD-10",
+      "modal": {
+        "title": "Add Chronic Disease",
+        "diseaseName": "Disease & Diagnosis Name",
+        "icd10Code": "ICD-10 Code",
+        "status": "Current Status",
+        "diseaseType": "Disease Type",
+        "diagnosisDate": "Diagnosis Date",
+        "medicalNotes": "Medical Notes",
+        "save": "Save Diagnosis",
+        "cancel": "Cancel",
+        "placeholder": "Search ICD-10 code"
+      }
     },
     "diagnosisStatus": {
       "ongoing": "Ongoing",
@@ -284,6 +317,7 @@
   },
   "invoices": {
     "title": "Invoices & Insurance",
+    "addTitle": "Add Invoice",
     "kpi": {
       "totalInvoices": "Total Invoices This Month",
       "collected": "Collected Amount",
@@ -302,6 +336,8 @@
       "patientName": "Patient Name",
       "date": "Date",
       "services": "Services",
+      "price": "Price",
+      "qty": "Qty",
       "amount": "Amount",
       "taxPct": "Tax (%)",
       "total": "Total",
@@ -385,6 +421,60 @@
       "printVoucher": "Print Voucher",
       "export": "Export Payments (PDF)",
       "searchPlaceholder": "Search patient..."
+    }
+    ,
+    "summary": {
+      "title": "Invoice Summary",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Tax",
+      "coverage": "Insurance Coverage",
+      "patientShare": "Patient Contribution",
+      "total": "Total"
+    },
+    "approval": {
+      "number": "Approval No.",
+      "date": "Approval Date"
+    },
+    "patient": {
+      "title": "Patient",
+      "fileNumber": "File No."
+    },
+    "actions": {
+      "issueInvoice": "Issue Invoice",
+      "saveDraft": "Save Draft",
+      "cancel": "Cancel",
+      "downloadPdf": "Download PDF",
+      "print": "Print Claim"
+    },
+    "form": {
+      "invoiceInfo": "Invoice Information",
+      "date": "Invoice Date",
+      "number": "Invoice No.",
+      "time": "Time",
+      "type": "Invoice Type",
+      "paymentStatus": "Payment Status",
+      "patientInfo": "Patient Information",
+      "patientName": "Patient Name",
+      "doctor": "Treating Doctor",
+      "insurance": "Insurance Company",
+      "discountPct": "Discount (%)",
+      "coPayment": "Co-payment",
+      "servicesTitle": "Services",
+      "addService": "Add Service",
+      "modal": {
+        "title": "Add Service",
+        "serviceLabel": "Medical Service",
+        "serviceOption_consult": "Consultation",
+        "serviceOption_followup": "Follow-up Visit",
+        "serviceOption_lab": "Lab Test",
+        "description": "Description",
+        "price": "Price",
+        "qty": "Qty",
+        "total": "Total",
+        "add": "Add Service",
+        "cancel": "Cancel"
+      }
     }
   },
   "zatca": {

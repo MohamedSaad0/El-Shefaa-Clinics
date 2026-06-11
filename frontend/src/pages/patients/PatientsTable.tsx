@@ -35,6 +35,20 @@ export default function PatientsTable({
     <div className="space-y-4">
       {/* Controls row */}
       <div className="flex items-center gap-3">
+
+        {/* Search — flex-1 fills the remaining space between dropdowns and the button */}
+        <div className="relative flex-1">
+          <input
+            type="text"
+            value={search}
+            onChange={(e) => onSearchChange(e.target.value)}
+            placeholder={t('patients.table.searchPlaceholder')}
+            className="border border-gray-200 rounded-lg ps-10 pe-4 py-2 text-sm w-full focus:outline-none focus:ring-2 focus:ring-green-200 bg-white"
+          />
+
+          {/* ps-10 = padding-start (right side in RTL), icon positioned at start */}
+          <Search size={16} className="absolute top-2.5 start-3 text-gray-400" />
+        </div>
         <select
           className={SELECT_CLASS}
           value={statusFilter}
@@ -60,19 +74,6 @@ export default function PatientsTable({
           <option value="neurology">{t('patients.specialty.neurology')}</option>
           <option value="pediatrics">{t('patients.specialty.pediatrics')}</option>
         </select>
-
-        {/* Search — flex-1 fills the remaining space between dropdowns and the button */}
-        <div className="relative flex-1">
-          <input
-            type="text"
-            value={search}
-            onChange={(e) => onSearchChange(e.target.value)}
-            placeholder={t('patients.table.searchPlaceholder')}
-            className="border border-gray-200 rounded-lg ps-10 pe-4 py-2 text-sm w-full focus:outline-none focus:ring-2 focus:ring-green-200 bg-white"
-          />
-          {/* ps-10 = padding-start (right side in RTL), icon positioned at start */}
-          <Search size={16} className="absolute top-2.5 start-3 text-gray-400" />
-        </div>
 
         <button
           onClick={onAddPatient}
@@ -119,15 +120,14 @@ export default function PatientsTable({
                 >
                   {/* File number: mono font makes the code easier to scan */}
                   <td className="px-6 py-4 text-start">
-                    <span className="font-mono text-xs text-gray-500">{patient.id}</span>
+                    <span className="font-mono text-xs text-green-800">{patient.id}</span>
                   </td>
 
                   <td className="px-6 py-4 text-start font-medium text-gray-800">
                     {patient.firstName} {patient.familyName}
                   </td>
 
-                  {/* dir="ltr" keeps numeric ID digits flowing left-to-right even in RTL page */}
-                  <td className="px-6 py-4 text-start text-gray-600" dir="ltr">
+                  <td className="px-6 py-4 text-start text-gray-600">
                     {patient.nationalId}
                   </td>
 
